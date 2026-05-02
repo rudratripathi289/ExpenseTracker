@@ -113,8 +113,7 @@ Backend (Render)
 https://img.shields.io/badge/Deployed%2520on-Render-46E3B7?style=for-the-badge&logo=render
 ```
 
-📜 License
-This project is licensed under the MIT License - see the LICENSE file for details.
+
 
 
 
